@@ -1,0 +1,6 @@
+{
+    "css.customData": [
+        "https://raw.githubusercontent.com/tailwindlabs/tailwindcss-intellisense/main/packages/tailwindcss-language-service/src/css-data.json"
+    ],
+    "css.lint.unknownAtRules": "ignore"
+}
